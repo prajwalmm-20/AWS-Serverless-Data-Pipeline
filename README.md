@@ -12,10 +12,6 @@ This project demonstrates a serverless data processing pipeline using AWS servic
 - Amazon CloudWatch
 - AWS IAM
 
-## Architecture
-
-![Architecture](architecture.png)
-
 ## Workflow
 
 1. Upload a file to S3.
